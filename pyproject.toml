@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "asciisaver"
+version = "0.1.0"
+description = "ASCII screensaver for the terminal"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = []
+
+[project.scripts]
+asciisaver = "asciisaver.__main__:run"
+
+[tool.setuptools.packages.find]
+where = ["src"]
