@@ -3,7 +3,7 @@
 ASCII screensaver for the terminal, for Linux and macOS. Python 3.8 or later,
 no other dependencies.
 
-<!-- Demo GIF: ![asciisaver running](demo.gif) -->
+<img width="800" height="419" alt="demo_asciisaver" src="https://github.com/user-attachments/assets/c19f2a03-c471-470e-a05d-aac886c039e5" />
 
 ## Install
 
