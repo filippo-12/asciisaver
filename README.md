@@ -24,7 +24,7 @@ Or run it from a clone, with nothing to install:
 ## Usage
 
     asciisaver            # random style
-    asciisaver city       # night skyline; also: lava, stars
+    asciisaver city       # night skyline; also: lava, stars, tux
     asciisaver --help
 
 Any key exits. From a clone, use `./asciisaver`.
